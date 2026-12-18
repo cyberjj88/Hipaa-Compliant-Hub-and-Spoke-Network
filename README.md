@@ -1,5 +1,9 @@
 # Lab 06: HIPAA-Compliant Hub and Spoke Network
 
+### Watch me do it here
+
+https://www.loom.com/share/69bf590c506e442e94130923aba84deb
+
 **Author:** Jair Smith
 **Series:** Azure Cloud Security Series
 **Lab Number:** 06 of ongoing curriculum
